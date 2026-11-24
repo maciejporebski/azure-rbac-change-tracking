@@ -1,0 +1,17 @@
+{
+  "Name": "EBM Calc Data User",
+  "Id": "bc578a8a-7f30-4777-bc46-55f9058a8388",
+  "IsCustom": false,
+  "Description": "Process health data in EBM Calc service API",
+  "Actions": [],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.HealthBot/healthBots/AIActions/EBMcalc/Process/Action"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

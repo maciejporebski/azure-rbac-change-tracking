@@ -24,6 +24,9 @@
     "Microsoft.BareMetal/peeringSettings/read",
     "Microsoft.Resources/subscriptions/resourcegroups/read",
     "Microsoft.Authorization/roleAssignments/read",
+    "Microsoft.Network/routeTables/write",
+    "Microsoft.Network/routeTables/delete",
+    "Microsoft.Network/routeTables/read",
     "Microsoft.Authorization/roleAssignments/delete"
   ],
   "NotActions": [],

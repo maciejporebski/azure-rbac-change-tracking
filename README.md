@@ -579,6 +579,7 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Durable Task Data Reader](roles/d6a5505f-6ebb-45a4-896e-ac8274cfc0ac.json) | [d6a5505f-6ebb-45a4-896e-ac8274cfc0ac](roles/d6a5505f-6ebb-45a4-896e-ac8274cfc0ac.json) |
 | [Durable Task Worker](roles/80d0d6b0-f522-40a4-8886-a5a11720c375.json) | [80d0d6b0-f522-40a4-8886-a5a11720c375](roles/80d0d6b0-f522-40a4-8886-a5a11720c375.json) |
 | [Dynamics 365 Customer Insights Service Role](roles/89f7a3ec-e9d0-40eb-9b96-c016a5c2a53f.json) | [89f7a3ec-e9d0-40eb-9b96-c016a5c2a53f](roles/89f7a3ec-e9d0-40eb-9b96-c016a5c2a53f.json) |
+| [EBM Calc Data User](roles/bc578a8a-7f30-4777-bc46-55f9058a8388.json) | [bc578a8a-7f30-4777-bc46-55f9058a8388](roles/bc578a8a-7f30-4777-bc46-55f9058a8388.json) |
 | [Edge Management Copilot User](roles/53e48117-a530-4075-bcbe-d91913e3bdb8.json) | [53e48117-a530-4075-bcbe-d91913e3bdb8](roles/53e48117-a530-4075-bcbe-d91913e3bdb8.json) |
 | [Edge Order Partner Inventory Manager Service Role](roles/f24a559b-c2fc-4409-b96e-9af4b0c28ad6.json) | [f24a559b-c2fc-4409-b96e-9af4b0c28ad6](roles/f24a559b-c2fc-4409-b96e-9af4b0c28ad6.json) |
 | [EdgeMarketPlace role](roles/4b2b8358-764b-4884-85c6-f4b7946d95ad.json) | [4b2b8358-764b-4884-85c6-f4b7946d95ad](roles/4b2b8358-764b-4884-85c6-f4b7946d95ad.json) |

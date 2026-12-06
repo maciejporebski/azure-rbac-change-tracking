@@ -1,0 +1,17 @@
+{
+  "Name": "Foundry Local Contributor",
+  "Id": "9b4783a4-a2b0-49de-abac-91fa7ad9820c",
+  "IsCustom": false,
+  "Description": "Manage Foundry Local control-plane resources.",
+  "Actions": [
+    "Microsoft.FoundryLocal/*"
+  ],
+  "NotActions": [],
+  "DataActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

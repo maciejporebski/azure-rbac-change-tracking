@@ -626,6 +626,8 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Flux Configurations Contributor](roles/61eb6405-5f4a-440b-ad03-fe06c5c85e44.json) | [61eb6405-5f4a-440b-ad03-fe06c5c85e44](roles/61eb6405-5f4a-440b-ad03-fe06c5c85e44.json) |
 | [Foundry Account Owner](roles/e47c6f54-e4a2-4754-9501-8e0985b135e1.json) | [e47c6f54-e4a2-4754-9501-8e0985b135e1](roles/e47c6f54-e4a2-4754-9501-8e0985b135e1.json) |
 | [Foundry Agent Consumer](roles/eed3b665-ab3a-47b6-8f48-c9382fb1dad6.json) | [eed3b665-ab3a-47b6-8f48-c9382fb1dad6](roles/eed3b665-ab3a-47b6-8f48-c9382fb1dad6.json) |
+| [Foundry Local Contributor](roles/9b4783a4-a2b0-49de-abac-91fa7ad9820c.json) | [9b4783a4-a2b0-49de-abac-91fa7ad9820c](roles/9b4783a4-a2b0-49de-abac-91fa7ad9820c.json) |
+| [Foundry Local Reader](roles/0f78a79f-9839-41b4-9e57-1367c03d3fb7.json) | [0f78a79f-9839-41b4-9e57-1367c03d3fb7](roles/0f78a79f-9839-41b4-9e57-1367c03d3fb7.json) |
 | [Foundry Owner](roles/c883944f-8b7b-4483-af10-35834be79c4a.json) | [c883944f-8b7b-4483-af10-35834be79c4a](roles/c883944f-8b7b-4483-af10-35834be79c4a.json) |
 | [Foundry Project Manager](roles/eadc314b-1a2d-4efa-be10-5d325db5065e.json) | [eadc314b-1a2d-4efa-be10-5d325db5065e](roles/eadc314b-1a2d-4efa-be10-5d325db5065e.json) |
 | [Foundry Project Runtime User](roles/142bfaed-a13f-4c2d-bed2-6db62c4a1009.json) | [142bfaed-a13f-4c2d-bed2-6db62c4a1009](roles/142bfaed-a13f-4c2d-bed2-6db62c4a1009.json) |

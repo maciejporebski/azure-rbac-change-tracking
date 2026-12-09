@@ -1,0 +1,25 @@
+{
+  "Name": "Container Apps Artifact Contributor",
+  "Id": "6236a244-6661-41a1-bd9b-411633affa66",
+  "IsCustom": false,
+  "Description": "Grants permission to create, update, and delete Container Apps Artifacts, but does not grant access to pull the contents of the Artifact.",
+  "Actions": [
+    "Microsoft.App/artifacts/write",
+    "Microsoft.App/artifacts/read",
+    "Microsoft.App/artifacts/delete",
+    "Microsoft.App/artifacts/versions/read",
+    "Microsoft.App/artifacts/versions/cancel/action",
+    "Microsoft.App/artifacts/versions/enable/action",
+    "Microsoft.App/artifacts/versions/disable/action",
+    "Microsoft.App/artifacts/versions/operationStatus/read",
+    "Microsoft.Resources/deployments/*"
+  ],
+  "NotActions": [],
+  "DataActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

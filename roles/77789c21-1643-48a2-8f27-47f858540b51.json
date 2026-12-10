@@ -15,6 +15,7 @@
     "Microsoft.Storage/storageAccounts/storageTaskAssignments/write",
     "Microsoft.Storage/storageAccounts/storageTaskAssignments/delete",
     "Microsoft.Storage/storageAccounts/storageTaskAssignments/reports/read",
+    "Microsoft.StorageActions/storageTasks/read",
     "Microsoft.Authorization/roleAssignments/write",
     "Microsoft.Authorization/roleAssignments/delete"
   ],

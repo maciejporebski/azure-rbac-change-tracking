@@ -888,6 +888,8 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Security Reader](roles/39bc4728-0917-49c7-9d2c-d95423bc2eb4.json) | [39bc4728-0917-49c7-9d2c-d95423bc2eb4](roles/39bc4728-0917-49c7-9d2c-d95423bc2eb4.json) |
 | [Security Service Entitlements Contributor](roles/23511ce8-0df2-4291-ac54-4c47989f54fa.json) | [23511ce8-0df2-4291-ac54-4c47989f54fa](roles/23511ce8-0df2-4291-ac54-4c47989f54fa.json) |
 | [Semantic Reranker User](roles/6c74a7c5-4a87-40f9-bb03-61e49aecbc78.json) | [6c74a7c5-4a87-40f9-bb03-61e49aecbc78](roles/6c74a7c5-4a87-40f9-bb03-61e49aecbc78.json) |
+| [Service Catalog Contributor Role](roles/24a4f4fe-2e18-4dbe-a77a-c0392e0cf51d.json) | [24a4f4fe-2e18-4dbe-a77a-c0392e0cf51d](roles/24a4f4fe-2e18-4dbe-a77a-c0392e0cf51d.json) |
+| [Service Catalog Reader Role](roles/f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35.json) | [f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35](roles/f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35.json) |
 | [Service Connector Contributor](roles/db7003cd-07a9-490c-bfa5-23e40314f8d7.json) | [db7003cd-07a9-490c-bfa5-23e40314f8d7](roles/db7003cd-07a9-490c-bfa5-23e40314f8d7.json) |
 | [Service Fabric Cluster Contributor](roles/b6efc156-f0da-4e90-a50a-8c000140b017.json) | [b6efc156-f0da-4e90-a50a-8c000140b017](roles/b6efc156-f0da-4e90-a50a-8c000140b017.json) |
 | [Service Fabric Managed Cluster Contributor](roles/83f80186-3729-438c-ad2d-39e94d718838.json) | [83f80186-3729-438c-ad2d-39e94d718838](roles/83f80186-3729-438c-ad2d-39e94d718838.json) |

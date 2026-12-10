@@ -7,7 +7,8 @@
     "Microsoft.App/agentSessions/read",
     "Microsoft.App/agentSessions/write",
     "Microsoft.App/agentSessions/delete",
-    "Microsoft.App/agentSessions/provision/action"
+    "Microsoft.App/agentSessions/provision/action",
+    "Microsoft.App/agentSessions/deprovision/action"
   ],
   "NotActions": [],
   "DataActions": [],

@@ -580,6 +580,7 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Durable Task Data Reader](roles/d6a5505f-6ebb-45a4-896e-ac8274cfc0ac.json) | [d6a5505f-6ebb-45a4-896e-ac8274cfc0ac](roles/d6a5505f-6ebb-45a4-896e-ac8274cfc0ac.json) |
 | [Durable Task Worker](roles/80d0d6b0-f522-40a4-8886-a5a11720c375.json) | [80d0d6b0-f522-40a4-8886-a5a11720c375](roles/80d0d6b0-f522-40a4-8886-a5a11720c375.json) |
 | [Dynamics 365 Customer Insights Service Role](roles/89f7a3ec-e9d0-40eb-9b96-c016a5c2a53f.json) | [89f7a3ec-e9d0-40eb-9b96-c016a5c2a53f](roles/89f7a3ec-e9d0-40eb-9b96-c016a5c2a53f.json) |
+| [EAndM Data User](roles/2f17ac47-730e-4810-8197-62fe6f215cdf.json) | [2f17ac47-730e-4810-8197-62fe6f215cdf](roles/2f17ac47-730e-4810-8197-62fe6f215cdf.json) |
 | [EBM Calc Data User](roles/bc578a8a-7f30-4777-bc46-55f9058a8388.json) | [bc578a8a-7f30-4777-bc46-55f9058a8388](roles/bc578a8a-7f30-4777-bc46-55f9058a8388.json) |
 | [Edge Management Copilot User](roles/53e48117-a530-4075-bcbe-d91913e3bdb8.json) | [53e48117-a530-4075-bcbe-d91913e3bdb8](roles/53e48117-a530-4075-bcbe-d91913e3bdb8.json) |
 | [Edge Order Partner Inventory Manager Service Role](roles/f24a559b-c2fc-4409-b96e-9af4b0c28ad6.json) | [f24a559b-c2fc-4409-b96e-9af4b0c28ad6](roles/f24a559b-c2fc-4409-b96e-9af4b0c28ad6.json) |
@@ -941,6 +942,7 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Storage Blob Data Owner](roles/b7e6dc6d-f1e8-4753-8033-0f276bb0955b.json) | [b7e6dc6d-f1e8-4753-8033-0f276bb0955b](roles/b7e6dc6d-f1e8-4753-8033-0f276bb0955b.json) |
 | [Storage Blob Data Reader](roles/2a2b9908-6ea1-4ae2-8e65-a410df84e7d1.json) | [2a2b9908-6ea1-4ae2-8e65-a410df84e7d1](roles/2a2b9908-6ea1-4ae2-8e65-a410df84e7d1.json) |
 | [Storage Blob Delegator](roles/db58b8e5-c6ad-4a2a-8342-4190687cbf4a.json) | [db58b8e5-c6ad-4a2a-8342-4190687cbf4a](roles/db58b8e5-c6ad-4a2a-8342-4190687cbf4a.json) |
+| [Storage Blob Metadata Reader](roles/00a52efa-d2d5-4132-af96-c9dc04ee336d.json) | [00a52efa-d2d5-4132-af96-c9dc04ee336d](roles/00a52efa-d2d5-4132-af96-c9dc04ee336d.json) |
 | [Storage Connector Contributor](roles/9d819e60-1b9f-4871-b492-4e6cdee0b50a.json) | [9d819e60-1b9f-4871-b492-4e6cdee0b50a](roles/9d819e60-1b9f-4871-b492-4e6cdee0b50a.json) |
 | [Storage DataShare Contributor](roles/35c49d44-ccc1-4b18-8267-cfb3bacdd396.json) | [35c49d44-ccc1-4b18-8267-cfb3bacdd396](roles/35c49d44-ccc1-4b18-8267-cfb3bacdd396.json) |
 | [Storage File Backup Contributor](roles/c8a487a2-c85b-4487-83a1-9f04cde10293.json) | [c8a487a2-c85b-4487-83a1-9f04cde10293](roles/c8a487a2-c85b-4487-83a1-9f04cde10293.json) |

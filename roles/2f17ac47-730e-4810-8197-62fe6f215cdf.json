@@ -1,0 +1,17 @@
+{
+  "Name": "EAndM Data User",
+  "Id": "2f17ac47-730e-4810-8197-62fe6f215cdf",
+  "IsCustom": false,
+  "Description": "Process health data in E&M service API",
+  "Actions": [],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.HealthBot/healthBots/AIActions/EAndM/Process/Action"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

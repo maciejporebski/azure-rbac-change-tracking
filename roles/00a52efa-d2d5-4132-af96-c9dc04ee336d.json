@@ -1,0 +1,18 @@
+{
+  "Name": "Storage Blob Metadata Reader",
+  "Id": "00a52efa-d2d5-4132-af96-c9dc04ee336d",
+  "IsCustom": false,
+  "Description": "Allows read access to Azure Storage blob metadata snapshots and journals in the $metadata container.",
+  "Actions": [],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.Storage/storageAccounts/blobServices/metadata/snapshot/read",
+    "Microsoft.Storage/storageAccounts/blobServices/metadata/journal/read"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

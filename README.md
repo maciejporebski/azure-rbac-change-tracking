@@ -678,6 +678,8 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Impact Reader](roles/68ff5d27-c7f5-4fa9-a21c-785d0df7bd9e.json) | [68ff5d27-c7f5-4fa9-a21c-785d0df7bd9e](roles/68ff5d27-c7f5-4fa9-a21c-785d0df7bd9e.json) |
 | [Inference Account Operator](roles/360cab3d-4340-4c96-816d-682fbd52b3e2.json) | [360cab3d-4340-4c96-816d-682fbd52b3e2](roles/360cab3d-4340-4c96-816d-682fbd52b3e2.json) |
 | [Inference Account Owner](roles/76315a85-9e6b-4514-9780-868b1977b64e.json) | [76315a85-9e6b-4514-9780-868b1977b64e](roles/76315a85-9e6b-4514-9780-868b1977b64e.json) |
+| [InfinityDB Contributor](roles/287c0c12-5d8d-46da-abcf-790489280b65.json) | [287c0c12-5d8d-46da-abcf-790489280b65](roles/287c0c12-5d8d-46da-abcf-790489280b65.json) |
+| [InfinityDB Reader](roles/d42fe596-4efd-4a5a-b557-8e5f423013cb.json) | [d42fe596-4efd-4a5a-b557-8e5f423013cb](roles/d42fe596-4efd-4a5a-b557-8e5f423013cb.json) |
 | [Informatica DataManagement Contributor role](roles/2e481b5d-5af3-463b-8b01-f9c948aaf0c5.json) | [2e481b5d-5af3-463b-8b01-f9c948aaf0c5](roles/2e481b5d-5af3-463b-8b01-f9c948aaf0c5.json) |
 | [Integration Service Environment Contributor](roles/a41e2c5b-bd99-4a07-88f4-9bf657a760b8.json) | [a41e2c5b-bd99-4a07-88f4-9bf657a760b8](roles/a41e2c5b-bd99-4a07-88f4-9bf657a760b8.json) |
 | [Integration Service Environment Developer](roles/c7aa55d3-1abb-444a-a5ca-5e51e485d6ec.json) | [c7aa55d3-1abb-444a-a5ca-5e51e485d6ec](roles/c7aa55d3-1abb-444a-a5ca-5e51e485d6ec.json) |

@@ -1,0 +1,28 @@
+{
+  "Name": "InfinityDB Reader",
+  "Id": "d42fe596-4efd-4a5a-b557-8e5f423013cb",
+  "IsCustom": false,
+  "Description": "Lets you view InfinityDB accounts and their resources. This role is in preview and subject to change.",
+  "Actions": [
+    "Microsoft.InfinityDB/accounts/read",
+    "Microsoft.InfinityDB/accounts/availableRegions/read",
+    "Microsoft.InfinityDB/accounts/databases/read",
+    "Microsoft.InfinityDB/accounts/integrations/read",
+    "Microsoft.InfinityDB/accounts/integrationTypes/read",
+    "Microsoft.InfinityDB/accounts/presets/read",
+    "Microsoft.InfinityDB/accounts/presetTypes/read",
+    "Microsoft.InfinityDB/locations/operationStatuses/read",
+    "Microsoft.InfinityDB/operations/read",
+    "Microsoft.InfinityDB/regions/read",
+    "Microsoft.Resources/deployments/read",
+    "Microsoft.Resources/subscriptions/resourceGroups/read"
+  ],
+  "NotActions": [],
+  "DataActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

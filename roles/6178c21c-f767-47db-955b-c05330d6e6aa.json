@@ -1,0 +1,17 @@
+{
+  "Name": "Storage Discovery Insights Data Collector",
+  "Id": "6178c21c-f767-47db-955b-c05330d6e6aa",
+  "IsCustom": false,
+  "Description": "Authorize Storage Discovery to collect insights from the assigned scope when configuring a workspace root. Does not grant insight reading, workspace management, or access to Storage data.",
+  "Actions": [],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.StorageDiscovery/insights/collect/action"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

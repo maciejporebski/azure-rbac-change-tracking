@@ -1,0 +1,17 @@
+{
+  "Name": "Storage Discovery Insights Data Reader",
+  "Id": "7c009428-7dd2-4018-998e-c8adbf9c0635",
+  "IsCustom": false,
+  "Description": "Read insights from a Storage Discovery workspace. Does not grant workspace management, collection configuration, or access to Storage data.",
+  "Actions": [],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.StorageDiscovery/insights/read"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

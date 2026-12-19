@@ -1,0 +1,17 @@
+{
+  "Name": "ORO Usage Operations Precheck Operator",
+  "Id": "1d18a0dd-a07b-4dd8-97f7-53ae3de5b894",
+  "IsCustom": false,
+  "Description": "Allows an approved service identity to invoke Usage Operations Precheck api.",
+  "Actions": [],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.UsageBilling/accounts/usageoperations/precheck/action"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/"
+  ],
+  "Condition": null,
+  "ConditionVersion": null
+}

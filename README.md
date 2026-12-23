@@ -820,6 +820,7 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Oracle.Database Owner Built-in Role](roles/4562aac9-b209-4bd7-a144-6d7f3bb516f4.json) | [4562aac9-b209-4bd7-a144-6d7f3bb516f4](roles/4562aac9-b209-4bd7-a144-6d7f3bb516f4.json) |
 | [Oracle.Database Reader Built-in Role](roles/d623d097-b882-4e1e-a26f-ac60e31065a1.json) | [d623d097-b882-4e1e-a26f-ac60e31065a1](roles/d623d097-b882-4e1e-a26f-ac60e31065a1.json) |
 | [Oracle.Database VmCluster Administrator Built-in Role](roles/e9ce8739-6fa2-4123-a0a2-0ef41a67806f.json) | [e9ce8739-6fa2-4123-a0a2-0ef41a67806f](roles/e9ce8739-6fa2-4123-a0a2-0ef41a67806f.json) |
+| [ORO Usage Operations Precheck Operator](roles/1d18a0dd-a07b-4dd8-97f7-53ae3de5b894.json) | [1d18a0dd-a07b-4dd8-97f7-53ae3de5b894](roles/1d18a0dd-a07b-4dd8-97f7-53ae3de5b894.json) |
 | [Owner](roles/8e3af657-a8ff-443c-a75c-2fe8c4bcb635.json) | [8e3af657-a8ff-443c-a75c-2fe8c4bcb635](roles/8e3af657-a8ff-443c-a75c-2fe8c4bcb635.json) |
 | [Pinecone.VectorDb Contributor Role](roles/dd799a69-ffc8-4aa8-9701-b51f686857d9.json) | [dd799a69-ffc8-4aa8-9701-b51f686857d9](roles/dd799a69-ffc8-4aa8-9701-b51f686857d9.json) |
 | [PlayFab Contributor](roles/0c8b84dc-067c-4039-9615-fa1a4b77c726.json) | [0c8b84dc-067c-4039-9615-fa1a4b77c726](roles/0c8b84dc-067c-4039-9615-fa1a4b77c726.json) |
@@ -948,6 +949,8 @@ This repository documents changes to Azure RBAC roles, by periodically fetching 
 | [Storage Blob Metadata Reader](roles/00a52efa-d2d5-4132-af96-c9dc04ee336d.json) | [00a52efa-d2d5-4132-af96-c9dc04ee336d](roles/00a52efa-d2d5-4132-af96-c9dc04ee336d.json) |
 | [Storage Connector Contributor](roles/9d819e60-1b9f-4871-b492-4e6cdee0b50a.json) | [9d819e60-1b9f-4871-b492-4e6cdee0b50a](roles/9d819e60-1b9f-4871-b492-4e6cdee0b50a.json) |
 | [Storage DataShare Contributor](roles/35c49d44-ccc1-4b18-8267-cfb3bacdd396.json) | [35c49d44-ccc1-4b18-8267-cfb3bacdd396](roles/35c49d44-ccc1-4b18-8267-cfb3bacdd396.json) |
+| [Storage Discovery Insights Data Collector](roles/6178c21c-f767-47db-955b-c05330d6e6aa.json) | [6178c21c-f767-47db-955b-c05330d6e6aa](roles/6178c21c-f767-47db-955b-c05330d6e6aa.json) |
+| [Storage Discovery Insights Data Reader](roles/7c009428-7dd2-4018-998e-c8adbf9c0635.json) | [7c009428-7dd2-4018-998e-c8adbf9c0635](roles/7c009428-7dd2-4018-998e-c8adbf9c0635.json) |
 | [Storage File Backup Contributor](roles/c8a487a2-c85b-4487-83a1-9f04cde10293.json) | [c8a487a2-c85b-4487-83a1-9f04cde10293](roles/c8a487a2-c85b-4487-83a1-9f04cde10293.json) |
 | [Storage File Data Privileged Contributor](roles/69566ab7-960f-475b-8e7c-b3118f30c6bd.json) | [69566ab7-960f-475b-8e7c-b3118f30c6bd](roles/69566ab7-960f-475b-8e7c-b3118f30c6bd.json) |
 | [Storage File Data Privileged Reader](roles/b8eda974-7b85-4f76-af95-65846b26df6d.json) | [b8eda974-7b85-4f76-af95-65846b26df6d](roles/b8eda974-7b85-4f76-af95-65846b26df6d.json) |
